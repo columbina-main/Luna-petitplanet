@@ -1,5 +1,7 @@
 # Luna-petitplanet
 
+简体中文 | [English](./README_EN.md)
+
 《星布谷地》（Petit Planet）的 Windows x64 辅助工具。
 
 [下载成品](https://github.com/columbina-main/Luna-petitplanet/releases) · [反馈问题](https://github.com/columbina-main/Luna-petitplanet/issues)
